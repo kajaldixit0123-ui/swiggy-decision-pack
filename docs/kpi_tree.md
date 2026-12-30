@@ -9,8 +9,7 @@ Arithmetic: tier1_rows x mean_monthly_orders = 1257 x 382.0644 ≈ 480255 (diffe
 |---|---|---|---|---|
 | Listed restaurants | tier1_rows | 1257 | More listed restaurants increase total monthly orders, assuming average orders per restaurant remain similar. | Restaurant Partnerships team |
 | Average orders per restaurant | mean_monthly_orders | 382.0644 | More orders per restaurant increase total monthly orders, even when the number of listed restaurants stays the same. | Growth team |
-| Mid-tier share | tier_Mid / tier1_rows | N / 1257 = S | A larger share of Mid-tier restaurants might increase average orders per restaurant and therefore total monthly orders, if the Part B pattern continues. | Restaurant Onboarding team |
-```
+| Mid-tier share | tier_Mid / tier1_rows | 582 / 1257 = 0.4630 | A larger share of Mid-tier restaurants might increase average orders per restaurant and therefore total monthly orders, if the Part B pattern continues. | Restaurant Onboarding team |```
 
 
 ```
