@@ -26,7 +26,12 @@ sum of price_for_two = 800700
 7. Price tier: Grouping prices into four tiers makes comparison easier, reveals order patterns, and helps identify which price segments perform best.
 
 ## Values computed before replacing anything
--The code fixed the impossible ratings first and then calculated the mean rating. This matters because ratings like 45 would artificially inflate the average and lead to incorrect values being used for missing ratings.
+- Median of valid ratings, used for impossible ratings: 4.1000
+- Median of valid price for two, used for impossible prices: INR 370.0000
+- Median of valid monthly orders, used for negative orders: 278.0000
+- Mean rating, used for blank ratings: 4.0911
+
+The medians were computed on the de-duplicated table before replacing anything. The mean rating was computed after the impossible ratings were replaced and before the blanks were filled, so that values like 45 could not inflate it.
 
 ## AI help
-The code in code/part_a.py, part_b.py and part_c.py was written by Claude. I ran it and checked the outputs.
+The code in code/part_a.py, part_b.py and part_c.py was written by Claude. Claude also helped draft the written documents. I ran the code and checked the outputs.
